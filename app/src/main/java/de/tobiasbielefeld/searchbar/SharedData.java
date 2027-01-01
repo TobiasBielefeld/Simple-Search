@@ -364,6 +364,7 @@ public class SharedData {
     }
 
     static public Bitmap byteArrayToBitmap(byte[] data) {
+        if (data == null || data.length == 0) return null;
         return BitmapFactory.decodeByteArray(data, 0, data.length);
     }
 
